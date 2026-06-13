@@ -1,0 +1,87 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+nav{
+    background:#ddd;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    text-decoration:none;
+    margin:15px;
+    color:black;
+}
+
+.container{
+    overflow:auto;
+}
+
+.left{
+    float:left;
+    width:48%;
+    padding:10px;
+}
+
+.right{
+    float:right;
+    width:48%;
+    padding:10px;
+}
+
+.person{
+    float:left;
+    width:45%;
+    border:1px solid #000;
+    margin:10px;
+    padding:10px;
+}
+
+.person img{
+    width:100%;
+}
+
+.clear{
+    clear:both;
+}
+
+.overflow-box{
+    width:300px;
+    height:120px;
+    overflow:auto;
+    border:1px solid black;
+    padding:10px;
+}
+
+form{
+    background:#eaeaea;
+    width:400px;
+    padding:15px;
+}
+
+label{
+    display:block;
+    margin-top:10px;
+}
+
+input,
+textarea,
+select{
+    width:100%;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    width:auto;
+    margin-top:10px;
+}
